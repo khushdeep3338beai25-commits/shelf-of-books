@@ -52,27 +52,6 @@ day-076-shelf-of-books/
 
 Follow these steps to run the project locally.
 
-**1. Clone the repository**
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-**2. Navigate to the project directory**
-
-```bash
-cd day-076-shelf-of-books
-```
-
-**3. Open the project**
-
-Open `index.html` in your browser or use the Live Server extension in VS Code.
-
-## 🌐 Live Demo
-
-Experience the digital library:
-
-**https://shelf-of-books-two.vercel.app/**
 
 ---
 
