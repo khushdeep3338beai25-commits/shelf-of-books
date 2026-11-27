@@ -5,17 +5,6 @@ SHELF OF BOOKS is an interactive digital library designed to make discovering an
 
 🌐 **Live Website:** https://shelf-of-books-two.vercel.app/
 
----
-
-## ✨ Features
-
-- 📚 **Digital Bookshelf** — Explore a beautifully organized collection of books.
-- 🔍 **Book Discovery** — Browse and discover books across different genres.
-- 🗂️ **Multiple Categories** — Explore curated collections and book genres.
-- 📖 **Book Information** — View book titles, authors, and publication details.
-- 🎨 **Modern UI/UX** — Clean, elegant, and editorial-inspired design.
-- 📱 **Fully Responsive** — Optimized for desktop, tablet, and mobile devices.
-- ⚡ **Smooth Interactions** — Enjoy an intuitive and seamless browsing experience.
 
 ## 🎨 Design Philosophy
 
