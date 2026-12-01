@@ -59,14 +59,6 @@ Experience the website live:
 
 ---
 
-## 💡 Project Vision
-
-Books open doors to new worlds, perspectives, and possibilities.
-
-SHELF OF BOOKS brings that feeling into the digital space through an elegant, accessible, and engaging browsing experience — making the discovery of great books feel special.
-
----
-
 <div align="center">
 
 ### 📖 Every Book Has a Story. Every Shelf Has a Discovery.
