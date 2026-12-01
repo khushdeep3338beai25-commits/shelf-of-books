@@ -9,23 +9,6 @@ Discover stories. Explore ideas. Find your next favourite read.
 🌐 **Live Experience:** https://shelf-of-books-two.vercel.app/
 
 ---
-
-## ✨ A World of Books, One Shelf Away
-
-Explore a thoughtfully designed digital reading space where discovering your next favourite book feels effortless.
-
-### 🌟 Key Features
-
-- 📚 **Beautiful Digital Bookshelf** — A visually engaging collection that brings books to life.
-- 🔎 **Effortless Book Discovery** — Explore books and uncover new reading interests.
-- 🗂️ **Curated Categories** — Browse organized collections across different genres.
-- 📖 **Book Details** — Discover titles, authors, and publication information.
-- 🎨 **Editorial-Inspired Interface** — A sophisticated design with refined typography and elegant layouts.
-- 📱 **Responsive Experience** — Beautifully adapts to desktop, tablet, and mobile screens.
-- ⚡ **Fluid Interactions** — Smooth navigation and intuitive browsing throughout the experience.
-
----
-
 ## 🎨 The Experience & Aesthetic
 
 Inspired by the timeless atmosphere of traditional libraries, SHELF OF BOOKS combines literary elegance with contemporary digital aesthetics.
@@ -39,31 +22,6 @@ Inspired by the timeless atmosphere of traditional libraries, SHELF OF BOOKS com
 - A calm, immersive reading-inspired atmosphere
 
 Every detail is designed to make exploring books feel enjoyable, engaging, and effortless.
-
----
-
-## 🛠️ Built With
-
-| Technology | Purpose |
-|---|---|
-| HTML5 | Structure and semantic markup |
-| CSS3 | Styling, layouts, animations and responsiveness |
-| JavaScript | Interactive elements and functionality |
-| Vercel | Deployment and hosting |
-
----
-
-## 📂 Project Structure
-
-```text
-day-076-shelf-of-books/
-│
-├── index.html
-├── css/
-├── js/
-├── assets/
-└── README.md
-```
 
 ---
 
